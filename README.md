@@ -45,7 +45,6 @@ I have a strong foundation in the **ICSE curriculum** and I am currently on an e
 ### 🧱 Extra: Minecraft Bedrock Addon Maker
 Outside of traditional programming, I am an active creator in the Minecraft ecosystem, applying logic to game design:
 
-- **🎮 Xbox Profile:** `Progamingp66`
 - **📦 MCPEDL:** [My Addons & Projects](https://mcpedl.com/user/indpriyanshuraj/)
 - **🔥 CurseForge:** [My Creative Works](https://www.curseforge.com/members/indpriyanshuraj/projects)
 
