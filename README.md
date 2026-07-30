@@ -34,14 +34,6 @@ I have a strong foundation in the **ICSE curriculum** and I am currently on an e
 
 ---
 
-### 📂 Featured Repositories
-*A collection of my learning sandboxes and ongoing projects.*
-
-- ☕ **[indpriyanshuraj/ICSE-COMPUTER-JAVA](https://github.com/indpriyanshuraj/ICSE-COMPUTER-JAVA)**
-  *A repository dedicated to Java programs and concepts related to the ICSE computer applications syllabus.*
-
----
-
 ### 🧱 Extra: Minecraft Bedrock Addon Maker
 Outside of traditional programming, I am an active creator in the Minecraft ecosystem, applying logic to game design:
 
