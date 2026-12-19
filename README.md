@@ -70,6 +70,12 @@ issue and addon release from both of my accounts is logged, filterable, at
 
 ## Elsewhere
 
-[GitHub](https://github.com/indpriyanshuraj) · [Contribution log](https://indpriyanshuraj.github.io) · [CurseForge](https://www.curseforge.com/members/indpriyanshuraj/projects) · [MCPEDL](https://mcpedl.com/user/indpriyanshuraj/) · [Bot site](https://indpriyanshuraj-bot.github.io/)
+<p align="center">
+<a href="https://github.com/indpriyanshuraj"><img src="./assets/icons/github.svg" width="15" height="15" alt="" /> GitHub</a> · <a href="https://www.curseforge.com/members/indpriyanshuraj/projects"><img src="./assets/icons/curseforge.svg" width="15" height="15" alt="" /> CurseForge</a> · <a href="https://mcpedl.com/user/indpriyanshuraj/"><img src="./assets/icons/mcpedl.svg" width="15" height="15" alt="" /> MCPEDL</a> · <a href="mailto:indpriyanshuraj@zohomail.in"><img src="./assets/icons/email.svg" width="15" height="15" alt="" /> Email</a> · <a href="https://github.com/indpriyanshuraj-bot"><img src="./assets/icons/bot-account.svg" width="15" height="15" alt="" /> Bot account</a> · <a href="https://indpriyanshuraj-bot.github.io/"><img src="./assets/icons/bot-site.svg" width="15" height="15" alt="" /> Bot site</a>
+</p>
+
+<p align="center">
+<sub>Built from <span class="mono">data/social.md</span> — 6 links, contact indpriyanshuraj@zohomail.in.</sub>
+</p>
 
 <sub>README and every card above are generated from the GitHub API by a weekly workflow — 556 items logged, last updated 2026-12-19.</sub>
