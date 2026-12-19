@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" role="img" aria-label="Contribution counters">
+  <rect x="0.5" y="0.5" width="879" height="103" rx="14" fill="#0a0e14" stroke="#1f2a38"/>
+<text x="90" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#f59e0b" letter-spacing="-1">766</text>
+  <text x="90" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.1em">CONTRIBUTIONS</text>
+  <line x1="160" y1="18" x2="160" y2="86" stroke="#1f2a38"/>
+  <text x="230" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#e6edf5" letter-spacing="-1">352</text>
+  <text x="230" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.1em">COMMITS</text>
+  <line x1="300" y1="18" x2="300" y2="86" stroke="#1f2a38"/>
+  <text x="370" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#e6edf5" letter-spacing="-1">94</text>
+  <text x="370" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.1em">PULL REQUESTS</text>
+  <line x1="440" y1="18" x2="440" y2="86" stroke="#1f2a38"/>
+  <text x="510" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#e6edf5" letter-spacing="-1">105</text>
+  <text x="510" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.1em">REVIEWS</text>
+  <line x1="580" y1="18" x2="580" y2="86" stroke="#1f2a38"/>
+  <text x="650" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#e6edf5" letter-spacing="-1">18</text>
+  <text x="650" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.1em">STARS</text>
+  <line x1="720" y1="18" x2="720" y2="86" stroke="#1f2a38"/>
+  <text x="790" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#e6edf5" letter-spacing="-1">1,552</text>
+  <text x="790" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.1em">DOWNLOADS</text>
+</svg>
