@@ -21,9 +21,9 @@ issue and addon release from both of my accounts is logged, filterable, at
 
 ## This week · 2026-W51
 
-`20 contributions` — indpriyanshuraj-bot 13 · indpriyanshuraj 7 · [open the week](https://indpriyanshuraj.github.io/week/2026-W51/)
+`25 contributions` — indpriyanshuraj-bot 18 · indpriyanshuraj 7 · [open the week](https://indpriyanshuraj.github.io/week/2026-W51/)
 
-## What I ship
+## Projects
 
 - **[`LeviLamroid`](https://github.com/indpriyanshuraj/LeviLamroid)** — Next-generation native C++ mod loader runtime and LeviLamina API parity framework for Minecraft Bedrock Edition (Android ARM64) on LeviLa… `C++` · 2★
 - **[`Playback`](https://github.com/indpriyanshuraj/Playback)** — A native LeviLamina client mod for recording, exporting, and replaying Minecraft Bedrock sessions. `C++` · 2★
@@ -42,9 +42,9 @@ issue and addon release from both of my accounts is logged, filterable, at
 | | [`indpriyanshuraj`](https://github.com/indpriyanshuraj) | [`indpriyanshuraj-bot`](https://github.com/indpriyanshuraj-bot) |
 |---|---|---|
 | role | everything I build | CI, dependency and release chores, PR review |
-| contributions (12mo) | 531 | 235 |
-| commits | 205 | 147 |
-| pull requests | 47 | 47 |
+| contributions (12mo) | 534 | 240 |
+| commits | 208 | 151 |
+| pull requests | 47 | 48 |
 | reviews | 89 | 16 |
 | public repos | 30 | 11 |
 
@@ -72,4 +72,4 @@ issue and addon release from both of my accounts is logged, filterable, at
 
 [GitHub](https://github.com/indpriyanshuraj) · [Contribution log](https://indpriyanshuraj.github.io) · [CurseForge](https://www.curseforge.com/members/indpriyanshuraj/projects) · [MCPEDL](https://mcpedl.com/user/indpriyanshuraj/) · [Bot site](https://indpriyanshuraj-bot.github.io/)
 
-<sub>README and every card above are generated from the GitHub API by a weekly workflow — 551 items logged, last updated 2026-12-19.</sub>
+<sub>README and every card above are generated from the GitHub API by a weekly workflow — 556 items logged, last updated 2026-12-19.</sub>
