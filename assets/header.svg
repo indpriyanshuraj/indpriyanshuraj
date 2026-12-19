@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-label="Priyanshu Raj — header">
+  <rect x="0.5" y="0.5" width="879" height="149" rx="14" fill="#0a0e14" stroke="#1f2a38"/>
+  <rect x="1" y="1" width="878" height="4" fill="#f59e0b" rx="2"/>
+  <text x="34" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#64748b" letter-spacing="0.14em">MINECRAFT BEDROCK TOOLING · TERMUX · INDIA</text>
+  <text x="34" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="700" fill="#e6edf5" letter-spacing="-1">Priyanshu Raj</text>
+  <text x="34" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b9bb0">github.com/indpriyanshuraj · indpriyanshuraj.github.io</text>
+  <text x="846" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f59e0b" letter-spacing="0.1em">OPEN TO WORK</text>
+  <text x="846" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b9bb0">766 contributions / 12mo</text>
+  <text x="846" y="112" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748b">41 repos · 18 stars · 1,552 downloads</text>
+  <text x="846" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">updated 2026-12-19</text>
+</svg>
