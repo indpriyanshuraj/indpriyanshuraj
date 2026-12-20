@@ -21,7 +21,7 @@ issue and addon release from both of my accounts is logged, filterable, at
 
 ## This week · 2026-W51
 
-`25 contributions` — indpriyanshuraj-bot 18 · indpriyanshuraj 7 · [open the week](https://indpriyanshuraj.github.io/week/2026-W51/)
+`37 contributions` — indpriyanshuraj-bot 29 · indpriyanshuraj 8 · [open the week](https://indpriyanshuraj.github.io/week/2026-W51/)
 
 ## Projects
 
@@ -42,11 +42,11 @@ issue and addon release from both of my accounts is logged, filterable, at
 | | [`indpriyanshuraj`](https://github.com/indpriyanshuraj) | [`indpriyanshuraj-bot`](https://github.com/indpriyanshuraj-bot) |
 |---|---|---|
 | role | everything I build | CI, dependency and release chores, PR review |
-| contributions (12mo) | 534 | 240 |
-| commits | 208 | 151 |
+| contributions (12mo) | 546 | 251 |
+| commits | 219 | 162 |
 | pull requests | 47 | 48 |
 | reviews | 89 | 16 |
-| public repos | 30 | 11 |
+| public repos | 31 | 11 |
 
 <sub>The bot is a machine account — it does not read messages. Anything that needs a human belongs here. [What it does →](https://indpriyanshuraj.github.io/bot/)</sub>
 
@@ -78,4 +78,4 @@ issue and addon release from both of my accounts is logged, filterable, at
 <sub>Built from <span class="mono">data/social.md</span> — 6 links, contact indpriyanshuraj@zohomail.in.</sub>
 </p>
 
-<sub>README and every card above are generated from the GitHub API by a weekly workflow — 556 items logged, last updated 2026-12-19.</sub>
+<sub>README and every card above are generated from the GitHub API by a weekly workflow — 568 items logged, last updated 2026-12-20.</sub>
