@@ -34,4 +34,7 @@ jobs:
         run: |
           python3 .site/scripts/commit_files.py "$GITHUB_REPOSITORY" main \
             "chore(profile): weekly refresh of cards and README" README.md assets
-          git pull --ff-only origin main
+          # The renderer left local edits in the tree; the commit already went up
+          # through the API, so drop the local copies and sync to the remote head.
+          git fetch -q origin main
+          git reset --hard -q origin/main
